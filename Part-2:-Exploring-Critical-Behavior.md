@@ -26,7 +26,7 @@ C<sub>v</sub> = -k<sub>B</sub>β<sup>2</sup> ΔE/Δβ
 </p>
 
 Both methods were used to determine C<sub>v</sub> at various temperatures:
-![](https://github.com/zachglick/Ising/blob/master/graphics/temp_energy.png)
+![](https://github.com/zachglick/Ising/blob/master/graphics/temp_cv.png)
 
 Note that the two methods are not completely equivalent. This may be due to the simple way in which the numerical derivative is taken. Only two small perturbations of βJ (± 0.01) are used to approximate the derivative. This could be improved by using a more sophisticated process of approximating the derivative and calculating additional perturbations.
 
