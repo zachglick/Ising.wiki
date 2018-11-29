@@ -1,7 +1,9 @@
-A 2-dimensional spin Ising model of size 20x20 was constructed. The temperature/spin coupling parameter, BJ, was set to 0.5 (below the critical temperature) and 1,000,000 Monte Carlo moves were performed, where each move constituted an attempt to flip a randomly selected spin from the crystal. This simulation was performed with three different initial spin distributions: all up, all down, and randomly oriented:
+A 2-dimensional spin Ising model of size `20x20` was constructed. The temperature/spin coupling parameter, `βJ`, was set to `0.5` (below the critical temperature) and 1,000,000 Monte Carlo moves were performed, where each move constituted an attempt to flip a randomly selected spin from the crystal. 
+
+This simulation was performed with three different initial spin distributions: all up, all down, and randomly oriented:
    
   [3 side by side gifs. Each gif shows spins(t), E(t), M(t)]
-  Repeated this test multiple times to see if the behavior was predictable:
+  Repeated this test multiple times to see if the behaviour was predictable:
   [time series with multiple trajectories]
   This does/doesn't agree with Onsager's result
   
