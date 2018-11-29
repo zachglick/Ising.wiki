@@ -1,6 +1,6 @@
 For convenience, all calculations in this part take place from the all-up starting state. Because of the symmetry of the spins, this doesn't affect the behaviour of the system after equilibration (outside of flipping the sign of the magnetization).
 
-From the previous section. it's evident that the Ising model reaches equilibrium early in the simulation. The expected values of ⟨E⟩, ⟨E<sup>2</sup>⟩, ⟨M⟩, and ⟨M<sup>2</sup>⟩ were calculated after a conservative equilibration period of 1500 cycles: These expectation values are used in the determination of σ<sub>E</sub> and σ<sub>M</sub>:
+From the previous section. it's evident that the Ising model reaches equilibrium early in the simulation. The intensive expected values of ⟨e⟩, ⟨e<sup>2</sup>⟩, ⟨m⟩, and ⟨m<sup>2</sup>⟩ were calculated after a conservative equilibration period of 1500 cycles: These expectation values are used in the determination of σ<sub>e</sub> and σ<sub>m</sub>:
 
 Both expected magnetization and energy vary with the temperature of the system. The following plots show these average values (± σ) as a function of temperature. The analytic Onsager magnetization is also plotted for reference:
 
@@ -17,11 +17,10 @@ Note the inaccuracy in sampling the magnetization near the critical temperature.
 At low T (high βJ), the expected energy of the system is at its lowest. This value steadily increases as temperature is increased (βJ is decreased). The relationship between temperature and energy can be explained by the temperature dependence of entropy. At higher temperatures, all states are more likely to be sampled, not just the few energetically favourable states with aligned spins. The fluctuation size can be explained with the same logic: the greater variety of states sampled at high temperatures corresponds to a greater variety of energies, increasing the size of the fluctuations.
 
 Lastly, heat capacity can be computed from the fluctuations in energy using the relationship (in units of k<sub>B<sub>/J):
-
 <p align="center"> 
 σ<sub>E</sub><sup>2</sup> = k<sub>B</sub>T<sup>2</sup>C<sub>v</sub>
 </p>
-This quantity can also be determined numerically by the method of finite differences: 
+C<sub>v</sub> can also be determined numerically by the method of finite differences: 
 <p align="center"> 
 C<sub>v</sub> = -k<sub>B</sub>β<sup>2</sup> ΔE/Δβ
 </p>
@@ -29,7 +28,7 @@ C<sub>v</sub> = -k<sub>B</sub>β<sup>2</sup> ΔE/Δβ
 Both methods were used to determine C<sub>v</sub> at various temperatures:
 ![](https://github.com/zachglick/Ising/blob/master/graphics/temp_energy.png)
 
-Note that the two methods are not completely equivalent. This may be due to the simple way in which the numerical derivative is taken. Only two small perturbations of Jβ (± 0.01) are used to approximate the derivative. This could be improved by using a more sophisticated process of approximating the derivative and calculating additional perturbations.
+Note that the two methods are not completely equivalent. This may be due to the simple way in which the numerical derivative is taken. Only two small perturbations of βJ (± 0.01) are used to approximate the derivative. This could be improved by using a more sophisticated process of approximating the derivative and calculating additional perturbations.
 
 
 
