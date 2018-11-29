@@ -1,4 +1,5 @@
-  a) Implement this additional Hamiltonian term in your MC code
+The Monte Carlo simulation can also be performed in the presence of an external magnetic field. Returning to the example from Part 1, a magnet of ~.9  
+
   b) You can estimate the relative strength of the field by how much the energy of the
 system changes relative to the zero field case.For βJ=0.5, what is the average magnetization
 without the field?  What is the average energy?  Assuming that the magnetization doesn’t
