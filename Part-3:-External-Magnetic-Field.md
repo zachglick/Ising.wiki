@@ -1,4 +1,23 @@
-The Monte Carlo simulation can also be performed in the presence of an external magnetic field. Returning to the example from Part 1, a magnet of ~.9  
+The Monte Carlo simulation can also be performed in the presence of an external magnetic field, which adds an additional term to the Hamiltonian of the Ising model:
+E_{field} = sum_{i = 1}^{N^2}Hs_{i} 
+
+Consider the system studied in Part 1: a 20x20 crystal with BJ = 0.5 (below the critical temperature). In Part 2 it was determined that E=0 and M=0 for this system. Assuming that the magnetic field does not affect the energy of the system, the ratio between the magnitude of H and the change in <E> is known:
+deltaE = -HM
+Consider the strength of the magnetic field corresponding to a deltaE of +- 5%:
+H = -+ E/M * 5% = -+ #
+This field was applied to the system:
+```
+code
+```
+table of H, <E>, <M>
+Conclusion that <M> does vary some
+
+Note that the presence of an external field breaks the symmetry of the spins, biasing the system in favour of either up or down. See how the average magnetization and energy change with H depending on whether the state in the all-up or all-down state:
+[graph]
+
+
+
+Returning to the example from Part 1, a magnet of ~.9  
 
   b) You can estimate the relative strength of the field by how much the energy of the
 system changes relative to the zero field case.For βJ=0.5, what is the average magnetization
