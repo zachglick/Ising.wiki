@@ -22,7 +22,7 @@ When the external field is aligned with the spins, ⟨m⟩ only increases by 0.0
 When the external field is aligned against the spins, the sign of ⟨m⟩ completely flips. Rather than slightly shift the all-up system in the down direction (which would make down spins less uncommon but still the minority), the field is strong enough that the system becomes all-down, which is more energetically favourable than all-up in this situation. This explains how energy manages to decrease by 7% instead of increase by 5%
 
 Note that the presence of an external field breaks the symmetry of the spins, biasing the system in favour of either up or down. See how the average magnetization and energy change with H depending on whether the state in the all-up or all-down state:
-[graph]
+![](https://github.com/zachglick/Ising/blob/master/graphics/field_mag.png)
 This graph shows exactly how the strength and direction of the magnetic field affects the minimum in which the system ends up at. With no field, the system will stay all-up or all-down. When the field aligned with the spin only slightly increases magnitude of ⟨m⟩. When the field is not aligned with the initial spin direction and weak, it decreases ⟨m⟩ slightly. A stronger field allows the system to hop to the other minima (aligning it with the field).
-[graph]
+![](https://github.com/zachglick/Ising/blob/master/graphics/field_energy.png)
 This graph shows how the symmetry-breaking magnetic field removes changes the degeneracy of the two minima. As before, an aligned field makes the initial minimum more favourable, while an anti-aligned spin makes the initial minimum less favourable, possibly to a point that the system reaches the other (now very favourable) minimum.
